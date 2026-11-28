@@ -64,9 +64,9 @@ a{color:inherit}
 .art .rings{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .art .glow{position:absolute;inset:12% 8%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,194,41,.38),rgba(255,194,41,.08) 60%,transparent);filter:blur(4px)}
 .art .disc{position:absolute;inset:14% 10%;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.12),rgba(255,255,255,.02) 65%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
-.art .hero-mito{position:absolute;left:4%;right:4%;top:24%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(8,24,16,.45))}
+.art .hero-mito{position:absolute;left:1%;right:7%;top:25%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(8,24,16,.45))}
 .art .hero-mito svg{width:100%;height:auto;display:block;overflow:visible;--c:1}
-.chip{position:absolute;display:flex;align-items:center;gap:9px;background:var(--card);color:var(--ink);border-radius:16px;padding:8px 14px 8px 8px;font-size:14px;font-weight:650;box-shadow:0 14px 30px -10px rgba(5,20,12,.55),0 0 0 1px rgba(23,35,28,.06);white-space:nowrap;animation:float 7s ease-in-out infinite}
+.chip{position:absolute;text-align:left;display:flex;align-items:center;gap:9px;background:var(--card);color:var(--ink);border-radius:16px;padding:8px 14px 8px 8px;font-size:14px;font-weight:650;box-shadow:0 14px 30px -10px rgba(5,20,12,.55),0 0 0 1px rgba(23,35,28,.06);white-space:nowrap;animation:float 7s ease-in-out infinite}
 .chip .ico{width:30px;height:30px;padding:4px;border-radius:10px;background:var(--yolk-soft);color:var(--ink)}
 .chip small{display:block;font-size:12px;font-weight:600;color:var(--g-mito);line-height:1.1}
 .chip b{display:block;line-height:1.15}
@@ -74,7 +74,7 @@ a{color:inherit}
 .chip.c2{right:2%;top:2%;animation-delay:-3s}
 .chip.c3{left:2%;bottom:10%;animation-delay:-5s}
 .chip.c4{right:0;bottom:4%;animation-delay:-2s}
-.score{position:absolute;right:9%;top:24%;width:78px;height:78px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 12px 24px -8px rgba(0,0,0,.5);animation:float 8s ease-in-out -4s infinite}
+.score{position:absolute;left:calc(50% - 39px);bottom:3%;width:78px;height:78px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 12px 24px -8px rgba(0,0,0,.5);animation:float 8s ease-in-out -4s infinite}
 .score svg{position:absolute;inset:0;transform:rotate(-90deg)}
 .score b{font-family:var(--f-d);font-size:24px;line-height:1;text-align:center}
 .score b small{display:block;font:700 9.5px var(--f-b);letter-spacing:.06em;text-transform:uppercase;color:#CFE5D6;margin-top:3px}
@@ -164,7 +164,7 @@ footer p{max-width:70ch}
   .chip{font-size:12.5px;padding:6px 10px 6px 6px;gap:7px;border-radius:13px}
   .chip .ico{width:24px;height:24px;padding:3px;border-radius:8px}
   .chip small{font-size:11px}
-  .score{width:60px;height:60px;right:6%;top:22%}.score b{font-size:19px}.score b small{font-size:8px}
+  .score{width:60px;height:60px;left:calc(50% - 30px);bottom:2%}.score b{font-size:19px}.score b small{font-size:8px}
   .cta .btn{width:100%}
   .frame{padding:6px;border-radius:18px}.frame video{border-radius:13px}.bar{padding:4px 6px 8px}.bar span{display:none}
   .frame-wrap{padding:0 10px}.frame::before{inset:-10px -10px auto auto}.frame::after{inset:auto auto -10px -10px}
