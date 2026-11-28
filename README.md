@@ -2,6 +2,8 @@
 
 A playful nutrition tracker built around Chris Masterjohn's *How to Be Deficient in Nothing*, plus a 30-second preview video.
 
+**▶ Live site: [seccombew.github.io/deficient-in-nothing](https://seccombew.github.io/deficient-in-nothing/)** · [Open the app](https://seccombew.github.io/deficient-in-nothing/app.html)
+
 ## What's here
 
 - `index.html`: landing page with the preview video and a link to the app
@@ -24,9 +26,9 @@ The app was first made on claude.ai, where a few features use Claude itself. Her
 - **Tell Claude, ask the guide**: shows a note that it only works on claude.ai.
 - **Dictation**: the mic button is hidden.
 
-## Publishing with GitHub Pages
+## Publishing
 
-Settings > Pages > Deploy from a branch > `main` / root. The site would then be public at `https://<user>.github.io/<repo>/`.
+The site is served by GitHub Pages from the `main` branch root, so every push to `main` updates https://seccombew.github.io/deficient-in-nothing/ within a minute or two.
 
 ## Disclaimer
 
