@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deficient in Nothing</title>
+<meta name="description" content="A playful tracker for Chris Masterjohn's How to Be Deficient in Nothing: log meals and watch your mitochondria power up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,0..100,0..1&family=Onest:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--paper:#FCFBF6;--card:#FFFFFF;--ink:#17231C;--ink2:#56645B;--line:#E2E4D8;
+--kale:#1F5A3E;--on-kale:#EEF6EF;--yolk:#FFC229;--yolk-deep:#B57B00;--beet:#D62F63;
+--f-d:"Fraunces",ui-serif,Georgia,serif;--f-b:"Onest",ui-sans-serif,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0F1A14;--card:#16241C;--ink:#EAF1E6;--ink2:#A3B5A8;--line:#2A3D31;--kale:#14392A;--beet:#FF6B95}}
+:root[data-theme="dark"]{--paper:#0F1A14;--card:#16241C;--ink:#EAF1E6;--ink2:#A3B5A8;--line:#2A3D31;--kale:#14392A;--beet:#FF6B95}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--f-b);overflow-x:clip}
+h1,h2{font-family:var(--f-d);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+.hero{background:var(--kale);color:var(--on-kale);padding:28px 16px 56px}
+.wrap{max-width:1040px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-d);font-weight:800;font-size:20px;font-variation-settings:"SOFT" 100,"WONK" 1}
+.brand svg{width:44px;height:30px}
+h1{font-size:clamp(38px,6vw,68px);color:#fff;margin:36px 0 14px}
+.lede{font-size:clamp(17px,2vw,20px);color:#CFE5D6;max-width:46ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.pri{background:var(--yolk);color:#2A1F00;box-shadow:0 4px 0 var(--yolk-deep)}
+.btn.pri:active{transform:translateY(2px);box-shadow:0 2px 0 var(--yolk-deep)}
+.btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn:focus-visible{outline:3px solid var(--yolk);outline-offset:3px}
+.film{max-width:1040px;margin:-36px auto 0;padding:0 16px}
+.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:24px;background:#000;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--yolk)}
+.points{max-width:1040px;margin:48px auto 0;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pt{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px}
+.pt h2{font-size:22px;margin-bottom:6px}
+.pt p{color:var(--ink2);font-size:15.5px}
+.again{max-width:1040px;margin:40px auto 0;padding:0 16px;display:flex;justify-content:center}
+.again .btn.pri{font-size:17px}
+footer{max-width:1040px;margin:48px auto 0;padding:18px 16px 40px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+@media (max-width:600px){.film video{border-radius:16px;box-shadow:5px 5px 0 var(--yolk)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M8 20c0-8 6-13 14-13h16c8 0 14 5 14 13s-6 13-14 13H22C14 33 8 28 8 20z" fill="#FF8DB0" stroke="#17231C" stroke-width="2.5"/><path d="M20 12v9M27 28v-9M34 12v9M41 28v-9" stroke="#FFF7E0" stroke-width="4" stroke-linecap="round"/><circle cx="14" cy="18" r="1.8" fill="#17231C"/><circle cx="19" cy="18" r="1.8" fill="#17231C"/></svg>Deficient in Nothing</div>
+    <h1>Feed your mitochondria. Watch them light up.</h1>
+    <p class="lede">A cheerful tracker for the Base Diet in <i>How to Be Deficient in Nothing</i>. Log what you eat, see which rules you hit today, and climb from C Tier to A Tier.</p>
+    <div class="cta">
+      <a class="btn pri" href="app.html">Open the app</a>
+      <a class="btn ghost" href="#watch">Watch the 30-second tour</a>
+    </div>
+  </div>
+</header>
+
+<section class="film" id="watch" aria-label="Preview video">
+  <video src="video/deficient-in-nothing-ad.mp4" poster="video/poster.jpg" controls playsinline autoplay muted loop preload="metadata">
+    Your browser can't play this video. <a href="video/deficient-in-nothing-ad.mp4">Download it</a> instead.
+  </video>
+</section>
+
+<section class="points" aria-label="What it does">
+  <div class="pt"><h2>Meals in, rules out</h2><p>Add food to breakfast, lunch, dinner and snacks, and the rule rings fill as you meet the guide's portions for the day.</p></div>
+  <div class="pt"><h2>A mitochondrion with a face</h2><p>Its eight parts power up as your vitamins, minerals, fats and aminos come in, so gaps are easy to spot.</p></div>
+  <div class="pt"><h2>Climb the tiers</h2><p>Start simple on C Tier, then move to tracking and lab work on B and A Tier, with tools for each step.</p></div>
+</section>
+
+<div class="again"><a class="btn pri" href="app.html">Open the app</a></div>
+
+<footer>
+  Your data stays in your own browser on this device. Built on <i>How to Be Deficient in Nothing</i> by Chris Masterjohn, paraphrased into rules. Educational, not medical or dietetic advice.
+</footer>
+</body>
+</html>
